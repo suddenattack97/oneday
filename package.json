@@ -1,0 +1,19 @@
+{
+  "name": "day-fortune",
+  "version": "1.0.0",
+  "description": "날짜의 의미와 운세, 1080×1350 인스타 피드 편집기",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron . --no-sandbox",
+    "backend": ".venv/bin/python python/backend.py --date 2026-08-28 --count 3",
+    "test:backend": ".venv/bin/python python/backend.py --date 2026-08-28 --count 3 --no-images",
+    "selftest": "electron . --no-sandbox --selftest",
+    "smoke": "electron . --no-sandbox --smoke"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1"
+  },
+  "dependencies": {
+    "fabric": "^5.3.1"
+  }
+}
